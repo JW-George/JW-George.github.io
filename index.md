@@ -16,7 +16,7 @@ author_profile: true
 
 # About Me
 
-Postdoctoral Research Fellow working on Deep Learning for Science & AI for Math.
+Postdoctoral Research Fellow working on "Deep Learning for Science" & "AI for Math".
 
 
 I am a Postdoctoral Research Fellow at IBS (Institute for Basic Science) BIMAG (Biomedical Mathematics Group), led by Prof. Jae Kyoung Kim. I received the B.S. (Bachelor of Science) and B.L.S. (Bachelor of Language Science) degrees in Computer Science and Language Technology from HUFS (Hankuk University of Foreign Studies), South Korea, in 2021, and the Ph.D. degree in Mathematics from the Graduate School, HUFS, in 2025. I was a Research Intern at NIMS (National Institute for Mathematical Sciences), South Korea. My research interests include Deep Learning for Science, Artificial Intelligence for Math, Natural Language Processing, Computer Vision, and Homomorphic Encryption.
@@ -41,15 +41,15 @@ I am a Postdoctoral Research Fellow at IBS (Institute for Basic Science) BIMAG (
 
 # Research Experience
 
-- *Mar. 2027\* - Aug. 2027\**, Postdoctoral Research Fellow. Mathematical Sciences, KAIST (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
+- *Mar. 2027\* - (ing)*, Postdoctoral Research Fellow. [Mathematical Sciences](https://mathsci.kaist.ac.kr), [KAIST](https://www.kaist.ac.kr) (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
 
-- *May. 2025 - Feb. 2027\**, Postdoctoral Research Fellow. BIMAG, [IBS](https://www.ibs.re.kr) (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
+- *May. 2025 - Feb. 2027\**, Postdoctoral Research Fellow. [BIMAG](https://www.ibs.re.kr/bimag), [IBS](https://www.ibs.re.kr) (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
 
-- *Mar. 2021 - Feb. 2025*, Research Assistant. KYR Lab, [HUFS](https://www.hufs.ac.kr) (Advisor: Prof. [Young Rock Kim](https://app.rndcircle.io/lab/762e666d-4612-4cf5-8765-31c73293a027)).
+- *Mar. 2021 - Feb. 2025*, Research Assistant. [Mathematics](https://math.hufs.ac.kr), [HUFS](https://www.hufs.ac.kr) (Advisor: Prof. [Young Rock Kim](https://app.rndcircle.io/lab/762e666d-4612-4cf5-8765-31c73293a027)).
 
-- *Sep. 2023 - Aug. 2024*, Research Intern. Data Analytics Team, [NIMS](https://www.nims.re.kr) (Advisor: Ph.D. [Yunkyong Hyon](https://sites.google.com/view/yunkyong/home)).
+- *Sep. 2023 - Aug. 2024*, Research Intern. [Data Analytics Team](https://www.nims.re.kr), [NIMS](https://www.nims.re.kr) (Advisor: Ph.D. [Yunkyong Hyon](https://sites.google.com/view/yunkyong/home)).
 
-- *Jul. 2019 - Feb. 2021*, Undergraduate Research Assistant. KYR Lab, HUFS (Advisor: Prof. [Young Rock Kim](https://app.rndcircle.io/lab/762e666d-4612-4cf5-8765-31c73293a027)).
+- *Jul. 2019 - Feb. 2021*, Undergraduate Research Assistant. [Mathematics](https://math.hufs.ac.kr), [HUFS](https://www.hufs.ac.kr) (Advisor: Prof. [Young Rock Kim](https://app.rndcircle.io/lab/762e666d-4612-4cf5-8765-31c73293a027)).
 
     \*: Expected.
 
