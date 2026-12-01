@@ -41,7 +41,7 @@ I am a Postdoctoral Research Fellow at IBS (Institute for Basic Science) BIMAG (
 
 # Research Experience
 
-- *Mar. 2027\* - (ing)*, Postdoctoral Research Fellow. [Mathematical Sciences](https://mathsci.kaist.ac.kr), [KAIST](https://www.kaist.ac.kr) (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
+- *Mar. 2027\* - (ing)*, Postdoctoral Research Fellow. [Research Center for Natural Sciences (RCNS)](https://natsci.kaist.ac.kr), [KAIST](https://www.kaist.ac.kr) (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
 
 - *May. 2025 - Feb. 2027\**, Postdoctoral Research Fellow. [BIMAG](https://www.ibs.re.kr/bimag), [IBS](https://www.ibs.re.kr) (Advisor: Prof. [Jae Kyoung Kim](http://mathsci.kaist.ac.kr/~jaekkim/)).
 
@@ -153,23 +153,15 @@ Workshop on Machine Learning and Compression, NeurIPS 2024 (Poster)
 
 ## Manuscripts in Under Review
 
-- *2026*, Robust and Tuning-free Decomposition of Scientific Time Series via Implicit Neural Representations<sup>&Dagger;</sup> (Under Review).
+- *2026*, Robust Decomposition of Scientific Time Series via Implicit Neural Representations without Dataset-Specific Tuning<sup>&Dagger;</sup> (Under Review).
 
 - *2026*, Robust Parameter Estimation for Dynamical Systems with Discontinuous Inputs: Deep Predictor-Corrector Network (DePCoN) Approach<sup>&Dagger;</sup> (Under Review).
 
-- *2026*, LLM-Based Peer Reviewer Recommendation System for Scientific Manuscript Submissions<sup>&Dagger;</sup> (Under Review)
+- *2026*, An Integrated Formula-Aware Framework for Reviewer Recommendation in Mathematics<sup>&Dagger;</sup> (Under Review)
 
-- *2026*, Robust Decomposition of Biomedical Signals via Implicit Neural Representations<sup>&Dagger;</sup> (Under Review)
+- *2026*, Non-Local Sparse Attention based Deep Laplacian Pyramid Networks for Super-Resolution<sup>&Dagger;</sup> (In preparation)
 
-- *2026*, Deep Predictor-Corrector Networks for Robust Parameter Estimation in Non-autonomous System with Discontinuous Inputs<sup>&Dagger;</sup> (Under Review)
-
-- *2026*, Category-Aware Multi-Positive Contrastive Learning for Biological Literature Representation<sup>&dagger;</sup> (Under Review)
-
-- *2026*, Robust LaTeX-Aware Representation Learning for Semantic Retrieval of Formula-Dense STEM Manuscripts<sup>&dagger;</sup> (Under Review)
-
-- *2026\**, Non-Local Sparse Attention based Deep Laplacian Pyramid Networks for Super-Resolution<sup>&Dagger;</sup> (In preparation)
-
-- *2026\**, Peer Reviewer Recommendation System for Biological Literature Representation<sup>&dagger;</sup> (In preparation)
+- *2026*, Category-Aware Multi-Positive Contrastive Learning for Biological Literature Representation<sup>&dagger;</sup> (In preparation)
 
     &Dagger;: (Co-)first author. &dagger;: Corresponding author. \*: Expected.
 
@@ -178,6 +170,8 @@ Workshop on Machine Learning and Compression, NeurIPS 2024 (Poster)
 # Presentations
 
 ## Invited Talks
+
+- *Oct. 2026*, Mathematics × AI: From Mathematical Modeling to Real-World Intelligence, *Soongsil University* (Seoul, Korea).
 
 - *Jul. 2026*, LoRA-Adapted Laplacian Pyramid Network with Non-Local Sparse Attention for Single Image Super-Resolution, *National Institute for Mathematical Sciences* (Daejeon, Korea).
 
@@ -218,6 +212,8 @@ Workshop on Machine Learning and Compression, NeurIPS 2024 (Poster)
 <br>
 
 # Academic Project
+
+- *Mar. 2027\* - (ing)*, Development of mathematics- and physics-based causal AI models for robust analysis and prediction, KAIST.
 
 - *May. 2025 - Feb. 2027\**, Multiscale dynamics in biosciences and medicine, IBS.
 
