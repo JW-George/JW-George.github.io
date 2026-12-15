@@ -16,10 +16,10 @@ author_profile: true
 
 # About Me
 
-Postdoctoral Research Fellow working on "Deep Learning for Science" & "AI for Math".
+Postdoctoral Research Fellow working on "AI for Science".
 
 
-I am a Postdoctoral Research Fellow at IBS (Institute for Basic Science) BIMAG (Biomedical Mathematics Group), led by Prof. Jae Kyoung Kim. I received the B.S. (Bachelor of Science) and B.L.S. (Bachelor of Language Science) degrees in Computer Science and Language Technology from HUFS (Hankuk University of Foreign Studies), South Korea, in 2021, and the Ph.D. degree in Mathematics from the Graduate School, HUFS, in 2025. I was a Research Intern at NIMS (National Institute for Mathematical Sciences), South Korea. My research interests include Deep Learning for Science, Artificial Intelligence for Math, Natural Language Processing, Computer Vision, and Homomorphic Encryption.
+I am a Postdoctoral Research Fellow at IBS (Institute for Basic Science) BIMAG (Biomedical Mathematics Group), led by Prof. Jae Kyoung Kim. I received the B.S. (Bachelor of Science) and B.L.S. (Bachelor of Language Science) degrees in Computer Science and Language Technology from HUFS (Hankuk University of Foreign Studies), South Korea, in 2021, and the Ph.D. degree in Mathematics from the Graduate School, HUFS, in 2025. I was a Research Intern at NIMS (National Institute for Mathematical Sciences), South Korea. My research interests include Artificial Intelligence for Science, Deep Learning, Mathematical modeling and Analysis of biological systems, Natural Language Processing, Computer Vision, and Homomorphic Encryption.
 
 <br>
 
@@ -171,6 +171,8 @@ Workshop on Machine Learning and Compression, NeurIPS 2024 (Poster)
 
 ## Invited Talks
 
+- *Dec. 2026*, Development of AI-Driven Model for Multimodal Data, *National Institute for Mathematical Sciences* (Daejeon, Korea).
+
 - *Oct. 2026*, Mathematics × AI: From Mathematical Modeling to Real-World Intelligence, *Soongsil University* (Seoul, Korea).
 
 - *Jul. 2026*, LoRA-Adapted Laplacian Pyramid Network with Non-Local Sparse Attention for Single Image Super-Resolution, *National Institute for Mathematical Sciences* (Daejeon, Korea).
@@ -213,7 +215,7 @@ Workshop on Machine Learning and Compression, NeurIPS 2024 (Poster)
 
 # Academic Project
 
-- *Mar. 2027\* - (ing)*, Development of mathematics- and physics-based causal AI models for robust analysis and prediction, KAIST.
+- *Mar. 2027\* - (ing)*, Physics- and Mathematics-Informed Causal AI Models for Robust Analysis and Prediction under Geometry, Boundary-Condition, Parameter, and Multi-Environment Shifts, KAIST.
 
 - *May. 2025 - Feb. 2027\**, Multiscale dynamics in biosciences and medicine, IBS.
 
